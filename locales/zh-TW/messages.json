@@ -1,0 +1,384 @@
+{
+  "common": {
+    "appName": "主流玩家MGs",
+    "loading": "載入中…",
+    "error": "錯誤",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "確認",
+    "like": "讚",
+    "save": "儲存",
+    "edit": "編輯",
+    "delete": "刪除",
+    "search": "搜尋",
+    "clear": "清除",
+    "filter": "篩選",
+    "sort": "排序",
+    "more": "更多",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "submit": "提交",
+    "reset": "重設",
+    "viewAll": "檢視全部",
+    "readMore": "閱讀更多",
+    "all": "全部",
+    "excellent": "優秀",
+    "veryGood": "很好",
+    "good": "良好",
+    "average": "一般",
+    "sortBy": "排序方式",
+    "newest": "最新",
+    "highestScore": "最高評分",
+    "mostLiked": "最多點讚",
+    "mostHelpful": "最有幫助",
+    "loadMore": "載入更多",
+    "reviews": "評價",
+    "category": "分類",
+    "platform": "平臺",
+    "timeRange": "時間範圍",
+    "language": "語言",
+    "yes": "是",
+    "no": "否",
+    "retry": "重試",
+    "reload": "重新載入",
+    "searching": "搜尋中...",
+    "loadFailed": "載入失敗",
+    "player": "玩家",
+    "gridView": "網格檢視",
+    "listView": "列表檢視",
+    "backToHome": "返回首頁",
+    "backToTop": "回到頂部",
+    "none": "無",
+    "rank": "排名",
+    "user": "使用者",
+    "level": "等級",
+    "experience": "經驗",
+    "games": "遊戲",
+    "registered": "註冊時間",
+    "pagination": {
+      "previous": "上一頁",
+      "next": "下一頁",
+      "pageOf": "第 {current} 頁，共 {total} 頁",
+      "showing": "顯示第 {start} - {end} 條，共 {total} 條記錄",
+      "perPage": "每頁顯示：",
+      "first": "首頁",
+      "last": "末頁",
+      "jumpTo": "前往：",
+      "pageNumber": "頁碼",
+      "go": "前往"
+    },
+    "rating": {
+      "superFun": "超好玩",
+      "fun": "好玩",
+      "average": "一般",
+      "notFun": "不好玩",
+      "none": "暫無評價"
+    },
+    "ratingShort": {
+      "superFun": "超棒",
+      "fun": "好玩",
+      "average": "一般",
+      "notFun": "一般",
+      "none": "無"
+    },
+    "options": "選項",
+    "close": "關閉",
+    "playtime": {
+      "minutesOnly": "{minutes}分鐘",
+      "hoursOnly": "{hours}小時",
+      "hoursAndMinutes": "{hours}小時{minutes}分鐘"
+    },
+    "toast": {
+      "networkErrorTitle": "網路連線失敗",
+      "networkErrorMessage": "請檢查您的網路連線並重試",
+      "permissionErrorTitle": "權限不足",
+      "permissionErrorDefaultMessage": "您沒有執行此操作的權限",
+      "validationErrorTitle": "輸入驗證失敗",
+      "operationSuccess": "{operation}成功",
+      "operationError": "{operation}失敗"
+    },
+    "evaluates": "評價",
+    "views": "瀏覽",
+    "favorites": "關注",
+    "unknownDeveloper": "未知開發商",
+    "errors": {
+      "tooFrequent": "操作太頻繁了，請稍後再試",
+      "timeout": "請求逾時，請稍後再試",
+      "network": "網路異常，請稍後再試"
+    },
+    "draftRestored": "已恢復上次未發布的內容"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "玩遊戲 - 主流玩家 MGs",
+      "listDescription": "在 MGs 站內直接遊玩瀏覽器小遊戲。"
+    },
+    "nav": {
+      "breadcrumb": "玩遊戲",
+      "backToList": "全部小遊戲"
+    },
+    "list": {
+      "empty": "暫無可用遊戲，敬請期待。",
+      "playNow": "開始遊玩",
+      "playCount": "{count} 次",
+      "modeSingle": "單機",
+      "modeMultiplayer": "聯機",
+      "modeBoth": "單機/聯機"
+    },
+    "detail": {
+      "commentsTitle": "留言與反饋",
+      "commentsHint": "歡迎分享心得、評價或改進建議。每條留言最多 100 字。",
+      "commentCounter": "{current} / {max} 字",
+      "commentPlaceholder": "寫下你的留言…",
+      "submitComment": "發表留言",
+      "loginToComment": "登入後即可留言",
+      "noComments": "還沒有留言，來搶沙發吧。",
+      "reply": "回覆",
+      "submitReply": "發表回覆",
+      "replyPlaceholder": "寫下回復…"
+    },
+    "multiplayer": {
+      "online": "聯機中",
+      "exitOnline": "退出聯機",
+      "roomId": "房間號"
+    },
+    "lobby": {
+      "title": "聯機對戰",
+      "subtitle": "已加入 {current} / {max} 人",
+      "defaultPlayerName": "玩家",
+      "createRoom": "建立房間",
+      "createHint": "建立房間並邀請好友，最多 {max} 人。",
+      "joinRoom": "加入房間",
+      "orJoin": "或",
+      "roomIdPlaceholder": "輸入房間號",
+      "copyLink": "複製連結",
+      "copyRoomId": "複製房間號",
+      "linkCopied": "已複製",
+      "roomIdCopied": "已複製",
+      "shareKeepAliveHint": "分享時切到其他 App 也沒關係，等待中的房間約保留 10 分鐘。",
+      "reconnecting": "連線中斷，正在重連…",
+      "connecting": "房間已建立，正在進入…",
+      "playerOffline": "暫時離開",
+      "emptySlot": "等待加入…",
+      "you": "你",
+      "startGame": "開始遊戲",
+      "hostCanStart": "人數已夠，可以開始遊戲。",
+      "waitHostStart": "等待房主開始遊戲…",
+      "needMorePlayers": "等待玩家加入（{current} / {max}）",
+      "leaveRoom": "離開房間",
+      "errors": {
+        "createFailed": "建立房間失敗",
+        "joinFailed": "加入房間失敗",
+        "roomNotFound": "房間不存在",
+        "roomFull": "房間已滿",
+        "copyFailed": "複製失敗"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "全屏遊玩",
+      "exitFullscreen": "退出全屏",
+      "fullscreenLabel": "遊戲全屏"
+    },
+    "errors": {
+      "loadFailed": "載入遊戲列表失敗",
+      "gameNotFound": "遊戲不存在",
+      "commentFailed": "發表留言失敗"
+    },
+    "hud": {
+      "score": "得分",
+      "best": "最佳",
+      "length": "長度",
+      "time": "用時",
+      "mines": "雷數",
+      "lines": "消除"
+    },
+    "player": {
+      "you": "你",
+      "toMove": "行棋中"
+    },
+    "result": {
+      "win": "你贏了！",
+      "lose": "你輸了"
+    },
+    "undo": {
+      "label": "悔棋",
+      "title": "撤回你剛走的一步",
+      "unavailable": "落子後、對方行棋前可以悔棋",
+      "revealBlocked": "這一步翻開了暗子，不能悔棋",
+      "selfNotice": "你悔了一步棋",
+      "opponentNotice": "對方悔了一步棋",
+      "rejected": "對方已落子，悔棋未生效"
+    },
+    "firstMove": {
+      "label": "先手",
+      "random": "隨機",
+      "self": "我先手",
+      "opponent": "對方先手",
+      "hint": {
+        "random": "開局時隨機決定誰先手",
+        "self": "你先手（{side}）",
+        "opponent": "對方先手（{side}）",
+        "swapped": "已與上局交換先後手"
+      }
+    },
+    "leaderboard": {
+      "title": "排行榜",
+      "metricScore": "最高分",
+      "metricTime": "最快通關",
+      "metricPlays": "遊玩次數",
+      "empty": "還沒有人上榜。",
+      "loading": "正在載入排行榜…",
+      "loadFailed": "排行榜載入失敗。",
+      "you": "你",
+      "notListed": "你的成績已保存，但沒有加入公開排行。",
+      "noRecord": "完成一局後會出現在這裡。",
+      "guestHint": "登入後才會記錄成績。",
+      "myRank": "我的排名",
+      "timeValue": "{seconds} 秒",
+      "playValue": "{count} 局",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "退出遊戲",
+      "exitConfirmTitle": "退出遊戲？",
+      "exitConfirmMessage": "對局還在進行。退出後會離開房間，對手將不能繼續這局。",
+      "info": "玩法",
+      "record": "棋譜",
+      "collapseRail": "收起",
+      "expandRail": "展開排行榜"
+    }
+  },
+  "jieqi": {
+    "seo": {
+      "title": "揭棋小遊戲 - 主流玩家MGs",
+      "description": "基於中國象棋揭棋（暗棋）的聯機雙人對戰小遊戲。"
+    },
+    "subtitle": "中國象棋 · 揭棋",
+    "heading": "棋盤替你守住暗子，直到它們邁出第一步",
+    "resetGame": "重新開始",
+    "leaveMatch": "離開對局",
+    "multiplayer": {
+      "hintIdle": "在聯機面板建立或加入房間後即可開始對局",
+      "hintWaitingPlayers": "已加入房間，等待玩家加入（{current} / {max}）",
+      "hintHostStart": "人數已滿，請點選「開始遊戲」",
+      "hintWaitHost": "人數已滿，等待房主開始遊戲",
+      "opponentLeft": "對手已離開，對局已結束",
+      "connectionLost": "聯機連線已斷開，對局已結束",
+      "reconnecting": "連線中斷，正在重連…"
+    },
+    "yourSide": "你執{side}",
+    "waitingOpponent": "等待對手行棋…",
+    "status": {
+      "myTurn": "你的回合",
+      "theirTurn": "{side}"
+    },
+    "hostRematchHint": "僅房主可開始新一局",
+    "currentSideMove": "{side}行棋",
+    "revealedCount": "已揭開 {revealed} / {total}",
+    "revealedCountTitle": "已揭開身份的暗子總數（含被吃掉的暗子，不含帥、將）",
+    "player": {
+      "you": "你",
+      "toMove": "行棋中"
+    },
+    "sound": {
+      "label": "音效",
+      "enable": "開啟音效",
+      "disable": "關閉音效"
+    },
+    "effects": {
+      "check": "將軍"
+    },
+    "result": {
+      "win": "你贏了",
+      "lose": "惜敗"
+    },
+    "soundCredit": "音效素材：tjlstar/Chinese-Chess（Apache-2.0），Kenney（CC0）",
+    "boardAriaLabel": "揭棋棋盤",
+    "river": {
+      "chu": "楚河",
+      "han": "漢界"
+    },
+    "winner": "{side}獲勝",
+    "gameOver": "對局結束",
+    "playAgain": "再來一局",
+    "surrender": "認輸",
+    "surrenderConfirmTitle": "確認認輸",
+    "surrenderConfirmMessage": "認輸後對手將獲勝，確定要認輸嗎？",
+    "modes": {
+      "classic": {
+        "label": "本陣營隨機",
+        "description": "暗子只從本陣營棋子池中隨機抽取"
+      },
+      "chaos": {
+        "label": "混沌隨機",
+        "description": "暗子可從雙方棋子池中隨機抽取"
+      }
+    },
+    "modeRules": {
+      "classic": "除帥、將外，雙方暗子僅在本陣營棋子池內洗牌；實際陣營與所在陣位一致。",
+      "chaos": "除帥、將外，雙方共 32 枚暗子在雙方棋子池中洗牌後放到陣位；陣位仍分紅黑，揭開前僅陣位所屬方可行動。"
+    },
+    "sections": {
+      "rules": "遊戲規則",
+      "modes": "遊戲模式",
+      "gameRecord": "對局記錄",
+      "captureMemory": "吃子記憶",
+      "moveLog": "棋譜記錄"
+    },
+    "rules": {
+      "base": [
+        "紅方先行，雙方輪流行棋。",
+        "明子：僅所屬陣營可移動。",
+        "暗子：僅該陣位所屬陣營可移動；按該陣位棋子類型走法，走後立即揭開身份。",
+        "不能吃己方棋子；吃掉對方將/帥即獲勝。"
+      ]
+    },
+    "side": {
+      "red": "紅方",
+      "black": "黑方",
+      "redShort": "紅",
+      "blackShort": "黑"
+    },
+    "pieces": {
+      "red": {
+        "general": "帥",
+        "advisor": "仕",
+        "elephant": "相",
+        "horse": "馬",
+        "rook": "車",
+        "cannon": "炮",
+        "soldier": "兵"
+      },
+      "black": {
+        "general": "將",
+        "advisor": "士",
+        "elephant": "象",
+        "horse": "馬",
+        "rook": "車",
+        "cannon": "炮",
+        "soldier": "卒"
+      }
+    },
+    "piece": {
+      "hidden": "?",
+      "hiddenTitle": "{side}陣位 · 暗{cover}（僅{side}可走）",
+      "revealedTitle": "{side}{piece}"
+    },
+    "capture": {
+      "empty": "無",
+      "capturesBy": "{side}吃子",
+      "revealAs": "揭開為",
+      "actuallyIs": "實為",
+      "action": "吃掉"
+    },
+    "log": {
+      "opening": "揭棋開始：紅方先行。",
+      "gameEnd": "對局結束：{side}獲勝。",
+      "surrender": "{side}認輸，{winner}獲勝。",
+      "position": "第{col}路第{row}行",
+      "memoryTitleHidden": "暗{cover}，實為{side}{piece}",
+      "memoryTitleRevealed": "{side}{piece}"
+    }
+  }
+}

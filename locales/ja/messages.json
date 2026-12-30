@@ -1,0 +1,384 @@
+{
+  "common": {
+    "appName": "メインゲーマーズ MGs",
+    "loading": "読み込み中…",
+    "error": "エラー",
+    "success": "成功",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "like": "いいね",
+    "save": "保存",
+    "edit": "編集",
+    "delete": "削除",
+    "search": "検索",
+    "clear": "クリア",
+    "filter": "絞り込み",
+    "sort": "並び替え",
+    "more": "もっと見る",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "submit": "送信",
+    "reset": "リセット",
+    "viewAll": "すべて見る",
+    "readMore": "続きを読む",
+    "all": "すべて",
+    "excellent": "最高",
+    "veryGood": "とても良い",
+    "good": "良い",
+    "average": "普通",
+    "sortBy": "並び替え",
+    "newest": "新着",
+    "highestScore": "評価が高い順",
+    "mostLiked": "いいねが多い順",
+    "mostHelpful": "参考になった順",
+    "loadMore": "さらに読み込む",
+    "reviews": "レビュー",
+    "category": "ジャンル",
+    "platform": "プラットフォーム",
+    "timeRange": "期間",
+    "language": "言語",
+    "yes": "はい",
+    "no": "いいえ",
+    "retry": "再試行",
+    "reload": "再読み込み",
+    "searching": "検索中...",
+    "loadFailed": "読み込みに失敗しました",
+    "player": "プレイヤー",
+    "gridView": "グリッド表示",
+    "listView": "リスト表示",
+    "backToHome": "ホームに戻る",
+    "backToTop": "ページトップへ",
+    "none": "なし",
+    "rank": "順位",
+    "user": "ユーザー",
+    "level": "レベル",
+    "experience": "経験値",
+    "games": "ゲーム",
+    "registered": "登録",
+    "pagination": {
+      "previous": "前のページ",
+      "next": "次のページ",
+      "pageOf": "{current} / {total} ページ",
+      "showing": "{start}–{end} 件 / 全 {total} 件",
+      "perPage": "表示件数：",
+      "first": "最初",
+      "last": "最後",
+      "jumpTo": "移動：",
+      "pageNumber": "ページ",
+      "go": "移動"
+    },
+    "rating": {
+      "superFun": "超おもしろい",
+      "fun": "おもしろい",
+      "average": "普通",
+      "notFun": "つまらない",
+      "none": "評価なし"
+    },
+    "ratingShort": {
+      "superFun": "超面白",
+      "fun": "面白",
+      "average": "普通",
+      "notFun": "微妙",
+      "none": "N/A"
+    },
+    "options": "オプション",
+    "close": "閉じる",
+    "playtime": {
+      "minutesOnly": "{minutes}分",
+      "hoursOnly": "{hours}時間",
+      "hoursAndMinutes": "{hours}時間{minutes}分"
+    },
+    "toast": {
+      "networkErrorTitle": "ネットワーク接続に失敗しました",
+      "networkErrorMessage": "接続を確認してから再試行してください",
+      "permissionErrorTitle": "権限がありません",
+      "permissionErrorDefaultMessage": "この操作を行う権限がありません",
+      "validationErrorTitle": "入力内容の検証に失敗しました",
+      "operationSuccess": "{operation}に成功しました",
+      "operationError": "{operation}に失敗しました"
+    },
+    "evaluates": "評価",
+    "views": "閲覧",
+    "favorites": "フォロー",
+    "unknownDeveloper": "開発元不明",
+    "errors": {
+      "tooFrequent": "操作が頻繁すぎます。しばらくしてから再試行してください。",
+      "timeout": "リクエストがタイムアウトしました。しばらくしてから再試行してください。",
+      "network": "ネットワークエラーです。しばらくしてから再試行してください。"
+    },
+    "draftRestored": "未公開の下書きを復元しました"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "ミニゲーム - MainGamers MGs",
+      "listDescription": "MGs サイト内でブラウザミニゲームをプレイ。"
+    },
+    "nav": {
+      "breadcrumb": "ミニゲーム",
+      "backToList": "ゲーム一覧"
+    },
+    "list": {
+      "empty": "現在プレイ可能なゲームはありません。",
+      "playNow": "プレイ",
+      "playCount": "{count} 回",
+      "modeSingle": "シングル",
+      "modeMultiplayer": "マルチ",
+      "modeBoth": "ソロ／マルチ"
+    },
+    "detail": {
+      "commentsTitle": "コメント・フィードバック",
+      "commentsHint": "感想・レビュー・提案をどうぞ。1 件あたり最大 100 字。",
+      "commentCounter": "{current} / {max} 字",
+      "commentPlaceholder": "コメントを入力…",
+      "submitComment": "投稿",
+      "loginToComment": "ログインしてコメント",
+      "noComments": "まだコメントがありません。",
+      "reply": "返信",
+      "submitReply": "返信を投稿",
+      "replyPlaceholder": "返信を入力…"
+    },
+    "multiplayer": {
+      "online": "オンライン中",
+      "exitOnline": "オンライン退出",
+      "roomId": "ルーム ID"
+    },
+    "lobby": {
+      "title": "オンライン対戦",
+      "subtitle": "{current} / {max} 人が参加",
+      "defaultPlayerName": "プレイヤー",
+      "createRoom": "ルーム作成",
+      "createHint": "ルームを作成して友達を招待（最大 {max} 人）。",
+      "joinRoom": "ルーム参加",
+      "orJoin": "または",
+      "roomIdPlaceholder": "ルーム ID を入力",
+      "copyLink": "リンクをコピー",
+      "copyRoomId": "ルームIDをコピー",
+      "linkCopied": "コピーしました",
+      "roomIdCopied": "コピーしました",
+      "shareKeepAliveHint": "共有のために他アプリへ切り替えても大丈夫です。待機中のルームは約 10 分間保持されます。",
+      "reconnecting": "接続が切れました。再接続中…",
+      "connecting": "ルームを作成しました。入室しています…",
+      "playerOffline": "一時離席",
+      "emptySlot": "参加待ち…",
+      "you": "あなた",
+      "startGame": "ゲーム開始",
+      "hostCanStart": "人数が揃いました。開始できます。",
+      "waitHostStart": "ホストの開始を待っています…",
+      "needMorePlayers": "プレイヤー待ち（{current} / {max}）",
+      "leaveRoom": "ルームを退出",
+      "errors": {
+        "createFailed": "ルーム作成に失敗",
+        "joinFailed": "参加に失敗",
+        "roomNotFound": "ルームが見つかりません",
+        "roomFull": "ルームが満員です",
+        "copyFailed": "コピーに失敗"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "全画面プレイ",
+      "exitFullscreen": "全画面を終了",
+      "fullscreenLabel": "ゲーム全画面"
+    },
+    "errors": {
+      "loadFailed": "ゲーム一覧の読み込みに失敗",
+      "gameNotFound": "ゲームが見つかりません",
+      "commentFailed": "コメント投稿に失敗"
+    },
+    "hud": {
+      "score": "スコア",
+      "best": "ベスト",
+      "length": "長さ",
+      "time": "タイム",
+      "mines": "地雷",
+      "lines": "消去"
+    },
+    "player": {
+      "you": "あなた",
+      "toMove": "手番"
+    },
+    "result": {
+      "win": "あなたの勝ち！",
+      "lose": "あなたの負け"
+    },
+    "undo": {
+      "label": "待った",
+      "title": "直前の自分の一手を取り消す",
+      "unavailable": "自分が指した後、相手が指す前なら待ったできます",
+      "revealBlocked": "この一手で伏せ駒が表になったため、待ったできません",
+      "selfNotice": "一手戻しました",
+      "opponentNotice": "相手が一手戻しました",
+      "rejected": "相手がすでに指したため、待ったは無効になりました"
+    },
+    "firstMove": {
+      "label": "先手",
+      "random": "ランダム",
+      "self": "自分が先手",
+      "opponent": "相手が先手",
+      "hint": {
+        "random": "対局開始時にランダムで先手を決めます",
+        "self": "あなたが先手（{side}）",
+        "opponent": "相手が先手（{side}）",
+        "swapped": "前局と先後を入れ替えました"
+      }
+    },
+    "leaderboard": {
+      "title": "ランキング",
+      "metricScore": "最高スコア",
+      "metricTime": "最短クリア",
+      "metricPlays": "プレイ回数",
+      "empty": "まだ誰もランクインしていません。",
+      "loading": "ランキングを読み込み中…",
+      "loadFailed": "ランキングを読み込めませんでした。",
+      "you": "あなた",
+      "notListed": "成績は保存されていますが、公開ランキングには載っていません。",
+      "noRecord": "1局終えると、ここに表示されます。",
+      "guestHint": "ログインすると成績が記録されます。",
+      "myRank": "自分の順位",
+      "timeValue": "{seconds}秒",
+      "playValue": "{count}回",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "ゲームを出る",
+      "exitConfirmTitle": "ゲームを出ますか？",
+      "exitConfirmMessage": "対局はまだ進行中です。出ると部屋を離れ、相手はこの対局を続けられません。",
+      "info": "遊び方",
+      "record": "棋譜",
+      "collapseRail": "閉じる",
+      "expandRail": "ランキングを開く"
+    }
+  },
+  "jieqi": {
+    "seo": {
+      "title": "揭棋ミニゲーム - 主流玩家MGs",
+      "description": "中国象棋・揭棋（暗棋）をベースにしたローカル2人対戦ミニゲームのプロトタイプ。"
+    },
+    "subtitle": "中国象棋 · 揭棋",
+    "heading": "暗子の正体が明かされるまで、盤面が秘密を守る",
+    "resetGame": "新しい対局",
+    "leaveMatch": "対局を退出",
+    "multiplayer": {
+      "hintIdle": "ルームを作成または参加すると対局を開始できます",
+      "hintWaitingPlayers": "ルーム参加済み — プレイヤー待ち（{current} / {max}）",
+      "hintHostStart": "人数が揃いました。「ゲーム開始」を押してください",
+      "hintWaitHost": "人数が揃いました。ホストの開始を待っています",
+      "opponentLeft": "相手が退出しました。対局は終了しました",
+      "connectionLost": "接続が切断されました。対局は終了しました",
+      "reconnecting": "接続が切れました。再接続中…"
+    },
+    "yourSide": "あなたは{side}",
+    "waitingOpponent": "相手の手番を待っています…",
+    "status": {
+      "myTurn": "手番",
+      "theirTurn": "{side}"
+    },
+    "hostRematchHint": "再戦はホストのみ開始できます",
+    "currentSideMove": "{side}の手番",
+    "revealedCount": "公開 {revealed} / {total}",
+    "revealedCountTitle": "正体が明かされた暗子の累計数（取られた子を含む）。帥・将は含まない",
+    "player": {
+      "you": "あなた",
+      "toMove": "手番"
+    },
+    "sound": {
+      "label": "効果音",
+      "enable": "効果音をオン",
+      "disable": "効果音をオフ"
+    },
+    "effects": {
+      "check": "王手"
+    },
+    "result": {
+      "win": "あなたの勝ち",
+      "lose": "敗北"
+    },
+    "soundCredit": "効果音素材：tjlstar/Chinese-Chess（Apache-2.0）、Kenney（CC0）",
+    "boardAriaLabel": "揭棋盤",
+    "river": {
+      "chu": "楚河",
+      "han": "漢界"
+    },
+    "winner": "{side}の勝利",
+    "gameOver": "対局終了",
+    "playAgain": "もう一局",
+    "surrender": "投了",
+    "surrenderConfirmTitle": "投了の確認",
+    "surrenderConfirmMessage": "投了すると相手の勝ちになります。よろしいですか？",
+    "modes": {
+      "classic": {
+        "label": "陣営ランダム",
+        "description": "暗子の正体は自陣の駒池からのみ決定"
+      },
+      "chaos": {
+        "label": "カオスランダム",
+        "description": "暗子の正体は双方の駒池から決定"
+      }
+    },
+    "modeRules": {
+      "classic": "帥・将を除き、各陣の暗子は自陣内で駒種をランダムにシャッフル。正体の陣営は配置位置と一致。",
+      "chaos": "帥・将を除く32枚の暗子は双方の駒池からシャッフルして配置。位置の赤黒は維持され、公開前は配置側のみが動かせる。"
+    },
+    "sections": {
+      "rules": "ゲームルール",
+      "modes": "プレイモード",
+      "gameRecord": "対局記録",
+      "captureMemory": "取った駒の記録",
+      "moveLog": "棋譜"
+    },
+    "rules": {
+      "base": [
+        "赤先手。交互に着手する。",
+        "明子：所属陣営のみ動かせる。",
+        "暗子：その配置位置の陣営のみ動かせる。配置位置の駒種の走法で動き、着手後すぐ正体が公開される。",
+        "自陣の駒は取れない。相手の将/帥を取ると勝利。"
+      ]
+    },
+    "side": {
+      "red": "赤方",
+      "black": "黒方",
+      "redShort": "赤",
+      "blackShort": "黒"
+    },
+    "pieces": {
+      "red": {
+        "general": "帥",
+        "advisor": "仕",
+        "elephant": "相",
+        "horse": "馬",
+        "rook": "車",
+        "cannon": "砲",
+        "soldier": "兵"
+      },
+      "black": {
+        "general": "将",
+        "advisor": "士",
+        "elephant": "象",
+        "horse": "馬",
+        "rook": "車",
+        "cannon": "砲",
+        "soldier": "卒"
+      }
+    },
+    "piece": {
+      "hidden": "暗",
+      "hiddenTitle": "{side}の位置 · 暗{cover}（{side}のみ可動）",
+      "revealedTitle": "{side}{piece}"
+    },
+    "capture": {
+      "empty": "なし",
+      "capturesBy": "{side}の取駒",
+      "revealAs": "公開",
+      "actuallyIs": "正体",
+      "action": "取"
+    },
+    "log": {
+      "opening": "揭棋開始：赤方先手。",
+      "gameEnd": "対局終了：{side}の勝利。",
+      "surrender": "{side}が投了し、{winner}の勝利。",
+      "position": "{row}路{col}",
+      "memoryTitleHidden": "暗{cover}、正体は{side}{piece}",
+      "memoryTitleRevealed": "{side}{piece}"
+    }
+  }
+}

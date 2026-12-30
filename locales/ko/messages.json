@@ -1,0 +1,384 @@
+{
+  "common": {
+    "appName": "메인게이머스 MGs",
+    "loading": "로딩 중…",
+    "error": "오류",
+    "success": "성공",
+    "cancel": "취소",
+    "confirm": "확인",
+    "like": "좋아요",
+    "save": "저장",
+    "edit": "편집",
+    "delete": "삭제",
+    "search": "검색",
+    "clear": "지우기",
+    "filter": "필터",
+    "sort": "정렬",
+    "more": "더보기",
+    "back": "뒤로",
+    "next": "다음",
+    "previous": "이전",
+    "submit": "제출",
+    "reset": "초기화",
+    "viewAll": "전체 보기",
+    "readMore": "더 읽기",
+    "all": "전체",
+    "excellent": "최고",
+    "veryGood": "매우 좋음",
+    "good": "좋음",
+    "average": "보통",
+    "sortBy": "정렬 기준",
+    "newest": "최신순",
+    "highestScore": "평점 높은순",
+    "mostLiked": "좋아요 많은순",
+    "mostHelpful": "도움된순",
+    "loadMore": "더 불러오기",
+    "reviews": "리뷰",
+    "category": "장르",
+    "platform": "플랫폼",
+    "timeRange": "기간",
+    "language": "언어",
+    "yes": "예",
+    "no": "아니요",
+    "retry": "다시 시도",
+    "reload": "새로고침",
+    "searching": "검색 중...",
+    "loadFailed": "불러오기에 실패했습니다",
+    "player": "플레이어",
+    "gridView": "그리드 보기",
+    "listView": "목록 보기",
+    "backToHome": "홈으로",
+    "backToTop": "맨 위로",
+    "none": "없음",
+    "rank": "순위",
+    "user": "사용자",
+    "level": "레벨",
+    "experience": "경험치",
+    "games": "게임",
+    "registered": "가입",
+    "pagination": {
+      "previous": "이전",
+      "next": "다음",
+      "pageOf": "{current} / {total}페이지",
+      "showing": "{total}건 중 {start}–{end} 표시",
+      "perPage": "페이지당:",
+      "first": "처음",
+      "last": "마지막",
+      "jumpTo": "이동:",
+      "pageNumber": "페이지",
+      "go": "이동"
+    },
+    "rating": {
+      "superFun": "아주 재미있음",
+      "fun": "재미있음",
+      "average": "보통",
+      "notFun": "재미없음",
+      "none": "리뷰 없음"
+    },
+    "ratingShort": {
+      "superFun": "최고",
+      "fun": "재미",
+      "average": "보통",
+      "notFun": "별로",
+      "none": "없음"
+    },
+    "options": "옵션",
+    "close": "닫기",
+    "playtime": {
+      "minutesOnly": "{minutes}분",
+      "hoursOnly": "{hours}시간",
+      "hoursAndMinutes": "{hours}시간 {minutes}분"
+    },
+    "toast": {
+      "networkErrorTitle": "네트워크 연결 실패",
+      "networkErrorMessage": "연결을 확인한 뒤 다시 시도하세요",
+      "permissionErrorTitle": "권한이 부족합니다",
+      "permissionErrorDefaultMessage": "이 작업을 수행할 권한이 없습니다",
+      "validationErrorTitle": "입력값 검증 실패",
+      "operationSuccess": "{operation}에 성공했습니다",
+      "operationError": "{operation}에 실패했습니다"
+    },
+    "evaluates": "평가",
+    "views": "조회",
+    "favorites": "관심",
+    "unknownDeveloper": "개발사 미상",
+    "errors": {
+      "tooFrequent": "요청이 너무 잦습니다. 잠시 후 다시 시도하세요.",
+      "timeout": "요청 시간이 초과되었습니다. 잠시 후 다시 시도하세요.",
+      "network": "네트워크 오류입니다. 잠시 후 다시 시도하세요."
+    },
+    "draftRestored": "게시되지 않은 마지막 초안을 복원했습니다"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "미니게임 - MainGamers MGs",
+      "listDescription": "브라우저에서 MGs 미니게임을 바로 플레이하세요."
+    },
+    "nav": {
+      "breadcrumb": "미니게임",
+      "backToList": "모든 미니게임"
+    },
+    "list": {
+      "empty": "아직 게임이 없습니다. 잠시 후 다시 확인해 주세요.",
+      "playNow": "지금 플레이",
+      "playCount": "{count}회 플레이",
+      "modeSingle": "싱글 플레이",
+      "modeMultiplayer": "멀티플레이",
+      "modeBoth": "싱글/멀티"
+    },
+    "detail": {
+      "commentsTitle": "댓글과 피드백",
+      "commentsHint": "팁, 후기, 제안을 남겨 주세요. 댓글당 최대 300자.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "댓글을 입력하세요…",
+      "submitComment": "댓글 등록",
+      "loginToComment": "댓글을 남기려면 로그인하세요",
+      "noComments": "아직 댓글이 없습니다. 첫 댓글을 남겨 보세요!",
+      "reply": "답글",
+      "submitReply": "답글 등록",
+      "replyPlaceholder": "답글을 입력하세요…"
+    },
+    "multiplayer": {
+      "online": "온라인",
+      "exitOnline": "온라인 세션 나가기",
+      "roomId": "방 ID"
+    },
+    "lobby": {
+      "title": "온라인 매치",
+      "subtitle": "{current} / {max}명 참가",
+      "defaultPlayerName": "플레이어",
+      "createRoom": "방 만들기",
+      "createHint": "방을 만들고 친구를 초대하세요 (최대 {max}명).",
+      "joinRoom": "방 참가",
+      "orJoin": "또는",
+      "roomIdPlaceholder": "방 ID 입력",
+      "copyLink": "링크 복사",
+      "copyRoomId": "방 ID 복사",
+      "linkCopied": "복사됨",
+      "roomIdCopied": "복사됨",
+      "shareKeepAliveHint": "공유를 위해 앱을 전환해도 됩니다. 대기실은 약 10분간 유지됩니다.",
+      "reconnecting": "연결이 끊겼습니다. 다시 연결 중…",
+      "connecting": "방이 만들어졌습니다. 입장 중…",
+      "playerOffline": "자리 비움",
+      "emptySlot": "대기 중…",
+      "you": "나",
+      "startGame": "게임 시작",
+      "hostCanStart": "모두 준비되었습니다. 시작할 수 있습니다.",
+      "waitHostStart": "방장이 시작하기를 기다리는 중…",
+      "needMorePlayers": "플레이어 대기 ({current} / {max})",
+      "leaveRoom": "방 나가기",
+      "errors": {
+        "createFailed": "방을 만들지 못했습니다",
+        "joinFailed": "방에 참가하지 못했습니다",
+        "roomNotFound": "방을 찾을 수 없습니다",
+        "roomFull": "방이 가득 찼습니다",
+        "copyFailed": "복사하지 못했습니다"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "전체 화면으로 플레이",
+      "exitFullscreen": "전체 화면 종료",
+      "fullscreenLabel": "게임 전체 화면"
+    },
+    "errors": {
+      "loadFailed": "게임을 불러오지 못했습니다",
+      "gameNotFound": "게임을 찾을 수 없습니다",
+      "commentFailed": "댓글을 등록하지 못했습니다"
+    },
+    "hud": {
+      "score": "점수",
+      "best": "최고",
+      "length": "길이",
+      "time": "시간",
+      "mines": "지뢰",
+      "lines": "제거"
+    },
+    "player": {
+      "you": "나",
+      "toMove": "차례"
+    },
+    "result": {
+      "win": "승리!",
+      "lose": "패배"
+    },
+    "undo": {
+      "label": "무르기",
+      "title": "방금 둔 수를 무릅니다",
+      "unavailable": "내가 둔 뒤 상대가 두기 전에만 무를 수 있습니다",
+      "revealBlocked": "이 수로 뒤집힌 말이 공개되어 무를 수 없습니다",
+      "selfNotice": "한 수를 물렀습니다",
+      "opponentNotice": "상대가 한 수를 물렀습니다",
+      "rejected": "상대가 이미 두어서 무르기가 적용되지 않았습니다"
+    },
+    "firstMove": {
+      "label": "선공",
+      "random": "무작위",
+      "self": "내가 선공",
+      "opponent": "상대 선공",
+      "hint": {
+        "random": "게임 시작 시 무작위로 선공을 정합니다",
+        "self": "내가 선공입니다 ({side})",
+        "opponent": "상대가 선공입니다 ({side})",
+        "swapped": "지난 판과 선후공을 바꿨습니다"
+      }
+    },
+    "leaderboard": {
+      "title": "순위표",
+      "metricScore": "최고 점수",
+      "metricTime": "최단 클리어",
+      "metricPlays": "플레이 횟수",
+      "empty": "아직 기록이 없습니다.",
+      "loading": "순위표를 불러오는 중…",
+      "loadFailed": "순위표를 불러오지 못했습니다.",
+      "you": "나",
+      "notListed": "기록은 저장되었지만 공개 순위에 표시되지 않습니다.",
+      "noRecord": "한 판을 끝내면 여기에 표시됩니다.",
+      "guestHint": "로그인하면 기록이 저장됩니다.",
+      "myRank": "내 순위",
+      "timeValue": "{seconds}초",
+      "playValue": "{count}회",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "게임 나가기",
+      "exitConfirmTitle": "게임을 나갈까요?",
+      "exitConfirmMessage": "대국이 아직 진행 중입니다. 나가면 방에서 나가고, 상대는 이 대국을 이어갈 수 없습니다.",
+      "info": "놀이 방법",
+      "record": "기보",
+      "collapseRail": "접기",
+      "expandRail": "순위표 열기"
+    }
+  },
+  "jieqi": {
+    "seo": {
+      "title": "제기 미니게임 - MainGamers MGs",
+      "description": "중국 장기를 바탕으로 한 온라인 2인 제기(암기) 미니게임."
+    },
+    "subtitle": "중국 장기 · 제기",
+    "heading": "숨겨진 말은 움직일 때까지 정체가 드러나지 않습니다",
+    "resetGame": "새 게임",
+    "leaveMatch": "대국 나가기",
+    "multiplayer": {
+      "hintIdle": "멀티플레이 패널에서 방을 만들거나 참가해 시작하세요",
+      "hintWaitingPlayers": "방 안 — 플레이어 대기 중 ({current} / {max})",
+      "hintHostStart": "방이 찼습니다 — 게임 시작을 누르세요",
+      "hintWaitHost": "방이 찼습니다 — 호스트의 시작을 기다리는 중",
+      "opponentLeft": "상대가 나갔습니다 — 대국이 종료되었습니다",
+      "connectionLost": "연결이 끊겼습니다 — 대국이 종료되었습니다",
+      "reconnecting": "연결이 끊겼습니다. 재연결 중…"
+    },
+    "yourSide": "당신은 {side}입니다",
+    "waitingOpponent": "상대를 기다리는 중…",
+    "status": {
+      "myTurn": "당신 차례",
+      "theirTurn": "{side}"
+    },
+    "hostRematchHint": "재대국은 호스트만 시작할 수 있습니다",
+    "currentSideMove": "{side} 차례",
+    "revealedCount": "공개 {revealed} / {total}",
+    "revealedCountTitle": "정체가 공개된 숨겨진 말의 합계(잡힌 말 포함). 장은 세지 않습니다",
+    "player": {
+      "you": "나",
+      "toMove": "차례"
+    },
+    "sound": {
+      "label": "효과음",
+      "enable": "효과음 켜기",
+      "disable": "효과음 끄기"
+    },
+    "effects": {
+      "check": "장군!"
+    },
+    "result": {
+      "win": "승리!",
+      "lose": "패배"
+    },
+    "soundCredit": "효과음 출처: tjlstar/Chinese-Chess(Apache-2.0), Kenney(CC0)",
+    "boardAriaLabel": "제기 바둑판",
+    "river": {
+      "chu": "초하",
+      "han": "한계"
+    },
+    "winner": "{side} 승리",
+    "gameOver": "게임 종료",
+    "playAgain": "다시 하기",
+    "surrender": "기권",
+    "surrenderConfirmTitle": "기권 확인",
+    "surrenderConfirmMessage": "기권하면 상대가 승리합니다. 계속할까요?",
+    "modes": {
+      "classic": {
+        "label": "진영 랜덤",
+        "description": "숨겨진 말은 자기 진영 말 풀에서만 뽑힙니다"
+      },
+      "chaos": {
+        "label": "혼돈 랜덤",
+        "description": "숨겨진 말은 양쪽 진영 말 풀에서 뽑힐 수 있습니다"
+      }
+    },
+    "modeRules": {
+      "classic": "장을 제외하고, 각 진영의 숨겨진 말은 그 진영의 말 풀 안에서만 섞입니다. 실제 진영은 칸 위치와 같습니다.",
+      "chaos": "장을 제외하고, 숨겨진 말 32개가 양쪽 말 풀에서 섞여 자리에 놓입니다. 칸의 홍/흑은 유지되며, 공개 전에는 그 칸의 주인만 움직일 수 있습니다."
+    },
+    "sections": {
+      "rules": "규칙",
+      "modes": "게임 모드",
+      "gameRecord": "기보",
+      "captureMemory": "포획 기록",
+      "moveLog": "수순"
+    },
+    "rules": {
+      "base": [
+        "홍이 선공이며 번갈아 둡니다.",
+        "공개된 말: 해당 진영만 움직일 수 있습니다.",
+        "숨겨진 말: 그 칸을 소유한 진영만 움직일 수 있으며, 그 칸의 말 종류로 움직인 뒤 공개됩니다.",
+        "자기 말은 잡을 수 없으며, 상대의 장을 잡으면 승리합니다."
+      ]
+    },
+    "side": {
+      "red": "홍",
+      "black": "흑",
+      "redShort": "홍",
+      "blackShort": "흑"
+    },
+    "pieces": {
+      "red": {
+        "general": "장",
+        "advisor": "사",
+        "elephant": "상",
+        "horse": "마",
+        "rook": "차",
+        "cannon": "포",
+        "soldier": "병"
+      },
+      "black": {
+        "general": "장",
+        "advisor": "사",
+        "elephant": "상",
+        "horse": "마",
+        "rook": "차",
+        "cannon": "포",
+        "soldier": "병"
+      }
+    },
+    "piece": {
+      "hidden": "?",
+      "hiddenTitle": "{side} 칸 · 숨김 {cover} ({side}만)",
+      "revealedTitle": "{side} {piece}"
+    },
+    "capture": {
+      "empty": "없음",
+      "capturesBy": "{side}의 포획",
+      "revealAs": "공개됨",
+      "actuallyIs": "실제",
+      "action": "포획"
+    },
+    "log": {
+      "opening": "제기가 시작되었습니다: 홍 선공.",
+      "gameEnd": "게임 종료: {side} 승리.",
+      "surrender": "{side} 기권 — {winner} 승리.",
+      "position": "{col}열 {row}행",
+      "memoryTitleHidden": "숨김 {cover}, 실제 {side} {piece}",
+      "memoryTitleRevealed": "{side} {piece}"
+    }
+  }
+}

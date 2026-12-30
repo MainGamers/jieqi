@@ -1,0 +1,384 @@
+{
+  "common": {
+    "appName": "Main Gamers",
+    "loading": "Cargando…",
+    "error": "Error",
+    "success": "Correcto",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "like": "Me gusta",
+    "save": "Guardar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "search": "Buscar",
+    "clear": "Borrar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "more": "Más",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "reset": "Restablecer",
+    "viewAll": "Ver todo",
+    "readMore": "Leer más",
+    "all": "Todo",
+    "excellent": "Excelente",
+    "veryGood": "Muy bueno",
+    "good": "Bueno",
+    "average": "Normal",
+    "sortBy": "Ordenar por",
+    "newest": "Más recientes",
+    "highestScore": "Mejor valorados",
+    "mostLiked": "Más gustados",
+    "mostHelpful": "Más útiles",
+    "loadMore": "Cargar más",
+    "reviews": "Reseñas",
+    "category": "Categoría",
+    "platform": "Plataforma",
+    "timeRange": "Periodo",
+    "language": "Idioma",
+    "yes": "Sí",
+    "no": "No",
+    "retry": "Reintentar",
+    "reload": "Recargar",
+    "searching": "Buscando...",
+    "loadFailed": "Error al cargar",
+    "player": "Jugador",
+    "gridView": "Vista de cuadrícula",
+    "listView": "Vista de lista",
+    "backToHome": "Volver al inicio",
+    "backToTop": "Volver arriba",
+    "none": "Ninguno",
+    "rank": "Puesto",
+    "user": "Usuario",
+    "level": "Nivel",
+    "experience": "EXP",
+    "games": "Juegos",
+    "registered": "Se unió",
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "pageOf": "Página {current} de {total}",
+      "showing": "Mostrando {start}–{end} de {total}",
+      "perPage": "Por página:",
+      "first": "Primera",
+      "last": "Última",
+      "jumpTo": "Ir a:",
+      "pageNumber": "Página",
+      "go": "Ir"
+    },
+    "rating": {
+      "superFun": "Súper divertido",
+      "fun": "Divertido",
+      "average": "Normal",
+      "notFun": "Poco divertido",
+      "none": "Sin reseñas"
+    },
+    "ratingShort": {
+      "superFun": "Súper",
+      "fun": "Divertido",
+      "average": "Normal",
+      "notFun": "Regular",
+      "none": "N/D"
+    },
+    "options": "Opciones",
+    "close": "Cerrar",
+    "playtime": {
+      "minutesOnly": "{minutes} min",
+      "hoursOnly": "{hours} h",
+      "hoursAndMinutes": "{hours} h {minutes} min"
+    },
+    "toast": {
+      "networkErrorTitle": "Error de conexión",
+      "networkErrorMessage": "Comprueba tu conexión e inténtalo de nuevo",
+      "permissionErrorTitle": "Permisos insuficientes",
+      "permissionErrorDefaultMessage": "No tienes permiso para realizar esta acción",
+      "validationErrorTitle": "Error de validación",
+      "operationSuccess": "{operation} se ha completado",
+      "operationError": "{operation} ha fallado"
+    },
+    "evaluates": "reseñas",
+    "views": "visitas",
+    "favorites": "seguidos",
+    "unknownDeveloper": "Desarrollador desconocido",
+    "errors": {
+      "tooFrequent": "Demasiado frecuente, inténtalo más tarde.",
+      "timeout": "Tiempo de espera agotado, inténtalo más tarde.",
+      "network": "Error de red, inténtalo más tarde."
+    },
+    "draftRestored": "Se restauró tu último borrador sin publicar"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "Jugar - MainGamers MGs",
+      "listDescription": "Juega a minijuegos directamente en el navegador en MGs."
+    },
+    "nav": {
+      "breadcrumb": "Jugar",
+      "backToList": "Todos los minijuegos"
+    },
+    "list": {
+      "empty": "Aún no hay juegos disponibles. Vuelve pronto.",
+      "playNow": "Jugar ahora",
+      "playCount": "{count} partidas",
+      "modeSingle": "Un jugador",
+      "modeMultiplayer": "Multijugador",
+      "modeBoth": "Solo o en línea"
+    },
+    "detail": {
+      "commentsTitle": "Comentarios y opiniones",
+      "commentsHint": "Comparte trucos, reseñas o sugerencias. Máximo 300 caracteres por comentario.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "Escribe tu comentario…",
+      "submitComment": "Publicar comentario",
+      "loginToComment": "Inicia sesión para comentar",
+      "noComments": "Aún no hay comentarios. ¡Sé el primero!",
+      "reply": "Responder",
+      "submitReply": "Publicar respuesta",
+      "replyPlaceholder": "Escribe una respuesta…"
+    },
+    "multiplayer": {
+      "online": "En línea",
+      "exitOnline": "Salir de la sesión en línea",
+      "roomId": "ID de sala"
+    },
+    "lobby": {
+      "title": "Partida en línea",
+      "subtitle": "{current} / {max} jugadores unidos",
+      "defaultPlayerName": "Jugador",
+      "createRoom": "Crear sala",
+      "createHint": "Crea una sala e invita a amigos (hasta {max} jugadores).",
+      "joinRoom": "Unirse a sala",
+      "orJoin": "o",
+      "roomIdPlaceholder": "Introduce el ID de sala",
+      "copyLink": "Copiar enlace",
+      "copyRoomId": "Copiar ID de sala",
+      "linkCopied": "Copiado",
+      "roomIdCopied": "Copiado",
+      "shareKeepAliveHint": "Puedes cambiar de app para compartir: las salas de espera permanecen abiertas unos 10 minutos.",
+      "reconnecting": "Conexión perdida, reconectando…",
+      "connecting": "Sala creada, entrando…",
+      "playerOffline": "ausente",
+      "emptySlot": "Esperando…",
+      "you": "tú",
+      "startGame": "Empezar partida",
+      "hostCanStart": "Todos listos. Puedes empezar.",
+      "waitHostStart": "Esperando a que el anfitrión empiece…",
+      "needMorePlayers": "Esperando jugadores ({current} / {max})",
+      "leaveRoom": "Salir de la sala",
+      "errors": {
+        "createFailed": "Error al crear la sala",
+        "joinFailed": "Error al unirse a la sala",
+        "roomNotFound": "Sala no encontrada",
+        "roomFull": "La sala está llena",
+        "copyFailed": "Error al copiar"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "Jugar a pantalla completa",
+      "exitFullscreen": "Salir de pantalla completa",
+      "fullscreenLabel": "Juego a pantalla completa"
+    },
+    "errors": {
+      "loadFailed": "Error al cargar los juegos",
+      "gameNotFound": "Juego no encontrado",
+      "commentFailed": "Error al publicar el comentario"
+    },
+    "hud": {
+      "score": "Puntos",
+      "best": "Récord",
+      "length": "Longitud",
+      "time": "Tiempo",
+      "mines": "Minas",
+      "lines": "Líneas"
+    },
+    "player": {
+      "you": "Tú",
+      "toMove": "Mueve"
+    },
+    "result": {
+      "win": "¡Ganaste!",
+      "lose": "Perdiste"
+    },
+    "undo": {
+      "label": "Deshacer",
+      "title": "Deshacer tu última jugada",
+      "unavailable": "Puedes deshacer tras tu jugada, antes de que mueva tu rival",
+      "revealBlocked": "Esta jugada reveló una pieza oculta y no se puede deshacer",
+      "selfNotice": "Deshiciste una jugada",
+      "opponentNotice": "Tu rival deshizo una jugada",
+      "rejected": "Tu rival ya movió, así que no se pudo deshacer"
+    },
+    "firstMove": {
+      "label": "Primer turno",
+      "random": "Aleatorio",
+      "self": "Yo primero",
+      "opponent": "Rival primero",
+      "hint": {
+        "random": "Quién empieza se decide al azar al iniciar la partida",
+        "self": "Empiezas tú ({side})",
+        "opponent": "Empieza tu rival ({side})",
+        "swapped": "Orden invertido respecto a la partida anterior"
+      }
+    },
+    "leaderboard": {
+      "title": "Clasificación",
+      "metricScore": "Mejor puntuación",
+      "metricTime": "Más rápido",
+      "metricPlays": "Partidas",
+      "empty": "Todavía no hay nadie.",
+      "loading": "Cargando la clasificación…",
+      "loadFailed": "No se pudo cargar la clasificación.",
+      "you": "Tú",
+      "notListed": "Tu resultado se guarda, pero no sales en la clasificación pública.",
+      "noRecord": "Aparecerá aquí cuando termines una partida.",
+      "guestHint": "Inicia sesión para guardar tus resultados.",
+      "myRank": "Mi puesto",
+      "timeValue": "{seconds} s",
+      "playValue": "{count}",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "Salir del juego",
+      "exitConfirmTitle": "¿Salir del juego?",
+      "exitConfirmMessage": "La partida sigue en curso. Al salir abandonas la sala y tu rival no podrá continuarla.",
+      "info": "Cómo jugar",
+      "record": "Partida",
+      "collapseRail": "Ocultar",
+      "expandRail": "Abrir la clasificación"
+    }
+  },
+  "jieqi": {
+    "seo": {
+      "title": "Minijuego Jieqi - MainGamers MGs",
+      "description": "Minijuego Jieqi (ajedrez oscuro) en línea para dos jugadores, basado en el ajedrez chino."
+    },
+    "subtitle": "Ajedrez chino · Jieqi",
+    "heading": "El tablero oculta tus piezas hasta que se mueven",
+    "resetGame": "Nueva partida",
+    "leaveMatch": "Abandonar partida",
+    "multiplayer": {
+      "hintIdle": "Crea o únete a una sala en el panel multijugador para empezar",
+      "hintWaitingPlayers": "En la sala — esperando jugadores ({current} / {max})",
+      "hintHostStart": "Sala completa — pulsa Empezar partida",
+      "hintWaitHost": "Sala completa — esperando a que el anfitrión empiece",
+      "opponentLeft": "El rival se ha ido — partida terminada",
+      "connectionLost": "Conexión perdida — partida terminada",
+      "reconnecting": "Conexión perdida, reconectando…"
+    },
+    "yourSide": "Juegas con {side}",
+    "waitingOpponent": "Esperando al rival…",
+    "status": {
+      "myTurn": "Tu turno",
+      "theirTurn": "{side}"
+    },
+    "hostRematchHint": "Solo el anfitrión puede iniciar la revancha",
+    "currentSideMove": "Turno de {side}",
+    "revealedCount": "Reveladas {revealed} / {total}",
+    "revealedCountTitle": "Total de piezas ocultas cuya identidad se ha revelado (incluidas las capturadas); no se cuentan los generales",
+    "player": {
+      "you": "Tú",
+      "toMove": "Mueve"
+    },
+    "sound": {
+      "label": "Sonido",
+      "enable": "Activar sonido",
+      "disable": "Silenciar"
+    },
+    "effects": {
+      "check": "¡Jaque!"
+    },
+    "result": {
+      "win": "¡Victoria!",
+      "lose": "Derrota"
+    },
+    "soundCredit": "Créditos de sonido: tjlstar/Chinese-Chess (Apache-2.0), Kenney (CC0)",
+    "boardAriaLabel": "Tablero de Jieqi",
+    "river": {
+      "chu": "Río Chu",
+      "han": "Frontera Han"
+    },
+    "winner": "Gana {side}",
+    "gameOver": "Fin de la partida",
+    "playAgain": "Jugar de nuevo",
+    "surrender": "Abandonar",
+    "surrenderConfirmTitle": "Confirmar abandono",
+    "surrenderConfirmMessage": "Si abandonas, ganará tu rival. ¿Seguro?",
+    "modes": {
+      "classic": {
+        "label": "Bando aleatorio",
+        "description": "Las piezas ocultas solo salen del grupo de su propio bando"
+      },
+      "chaos": {
+        "label": "Caos aleatorio",
+        "description": "Las piezas ocultas pueden salir de los grupos de ambos bandos"
+      }
+    },
+    "modeRules": {
+      "classic": "Excepto los generales, las piezas ocultas de cada bando se barajan solo dentro del grupo de ese bando; el bando real coincide con la posición en el tablero.",
+      "chaos": "Excepto los generales, las 32 piezas ocultas se barajan desde ambos grupos y se colocan en sus posiciones; las casillas siguen siendo rojas o negras, y solo el dueño de la posición puede moverlas antes de revelarlas."
+    },
+    "sections": {
+      "rules": "Reglas",
+      "modes": "Modos de juego",
+      "gameRecord": "Registro de la partida",
+      "captureMemory": "Memoria de capturas",
+      "moveLog": "Registro de jugadas"
+    },
+    "rules": {
+      "base": [
+        "Empiezan las rojas; los jugadores se alternan.",
+        "Piezas reveladas: solo puede moverlas su bando.",
+        "Piezas ocultas: solo puede moverlas el bando que posee esa casilla; se mueven según el tipo de pieza de esa posición y se revelan al moverse.",
+        "No puedes capturar tus propias piezas; capturar al general rival gana la partida."
+      ]
+    },
+    "side": {
+      "red": "Rojas",
+      "black": "Negras",
+      "redShort": "R",
+      "blackShort": "N"
+    },
+    "pieces": {
+      "red": {
+        "general": "General",
+        "advisor": "Consejero",
+        "elephant": "Elefante",
+        "horse": "Caballo",
+        "rook": "Carro",
+        "cannon": "Cañón",
+        "soldier": "Soldado"
+      },
+      "black": {
+        "general": "General",
+        "advisor": "Consejero",
+        "elephant": "Elefante",
+        "horse": "Caballo",
+        "rook": "Carro",
+        "cannon": "Cañón",
+        "soldier": "Soldado"
+      }
+    },
+    "piece": {
+      "hidden": "?",
+      "hiddenTitle": "Posición {side} · oculta {cover} (solo {side})",
+      "revealedTitle": "{side} {piece}"
+    },
+    "capture": {
+      "empty": "Ninguna",
+      "capturesBy": "Capturas de {side}",
+      "revealAs": "revelada como",
+      "actuallyIs": "en realidad",
+      "action": "captura"
+    },
+    "log": {
+      "opening": "Jieqi empezado: mueven las Rojas.",
+      "gameEnd": "Fin de la partida: gana {side}.",
+      "surrender": "{side} abandona — gana {winner}.",
+      "position": "columna {col} fila {row}",
+      "memoryTitleHidden": "{cover} oculta, en realidad {side} {piece}",
+      "memoryTitleRevealed": "{side} {piece}"
+    }
+  }
+}
